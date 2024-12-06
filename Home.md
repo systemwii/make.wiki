@@ -1,3 +1,3 @@
 Welcome to the make wiki!
 
-* [About Symbol Visibility](../Symbol-Visibility)
+* [About Symbol Visibility](wiki/Symbol-Visibility)
