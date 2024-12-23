@@ -4,7 +4,7 @@ I spotted him removing the link to this repository from the OP...
 
 <img width="239" alt="image" src="https://github.com/user-attachments/assets/67e586b7-3fae-41f5-9b56-f891381ded30" />
 
-Oh but this is disgusting lol. That's crazy that people can put words in each other's mouth and delete the evidence like that. Well, I suppose I must rescue my writing from his clutches. This is a copy of the discussion we had (I tried to recover the original from memory...), showing his interesting attitude towards the Makefiles, towards his own work and my reinvention of it.
+Oh but this is disgusting lol. That's crazy that people can put words in each other's mouth and delete the evidence like that. Well, I suppose I must rescue my writing from his clutches. This is a copy of the discussion between him and me (I tried to recover my original words from memory...), showing his interesting attitude towards the Makefiles, towards his own work and my reinvention of it.
 
 ## Transcript
 
@@ -53,6 +53,10 @@ Currently we're looking at using cmake instead while preserving the Makefile bas
 
 ---
 
+**WinterMute** closed this as completed
+
+---
+
 thanks for the prompt response :)
 
 don't worry about me reinventing and then asking; i mentioned your essay because i hadn't intended to ask, but reading it convinced me you'd like to know about projects that have some will to give back and work towards the common good. at the very least, despite the excessive time it took, i am very happy with my setup for my own projects
@@ -76,6 +80,10 @@ This, most often, is simply trying to use the build system in a way it was never
 The simple explanation is that it was intended to promote the use of Makefiles and dependency tracking in a world where people were trying to build whole projects by putting the whole command line in a batch file.
 
 This is an issue tracker though, it isn't a discussion board.
+
+---
+
+**WinterMute** closed this as not planned
 
 ## Commentary
 
