@@ -4,7 +4,7 @@ I spotted him removing the link to this repository from the OP...
 
 <img width="239" alt="image" src="https://github.com/user-attachments/assets/67e586b7-3fae-41f5-9b56-f891381ded30" />
 
-Oh but this is disgusting lol. That's crazy that people can put words in each other's mouth and delete the evidence like that. Well, I suppose I must rescue my writing from his clutches. This is a copy of the discussion between him and me (I tried to recover my original words from memory...), showing his interesting attitude towards the Makefiles, towards his own work and my reinvention of it.
+This is disgusting ngl. That's crazy that people can put words in each other's mouth and delete the evidence like that. Very bad for those of us with gaslighting traumas. Well, I suppose I must rescue my writing from his control. This is a copy of the discussion between him and me (I tried to recover my original words from memory...), showing his interesting attitude towards the Makefiles, towards his own work and my reinvention of it.
 
 ## Transcript
 
@@ -87,4 +87,6 @@ This is an issue tracker though, it isn't a discussion board.
 
 ## Commentary
 
-Interesting guy. The graveyard of other issues on that repository is also worth a read. If you try to exert control to the extent of putting words in people's mouths then your dream of being dictator of your own ecosystem will be stymied by this kind of thing – a permanent warning to others to not answer your request for collaboration in the future. 
+The graveyard of other issues on that repository is also worth a read. If you try to exert control to the extent of putting words in people's mouths then your dream of being dictator of your own ecosystem will be stymied by this kind of thing – a permanent warning to others to not answer your request for collaboration in the future.
+
+– pyorot
